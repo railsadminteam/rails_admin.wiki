@@ -1,13 +1,3 @@
-You can display an historic of all actions done on any model/instance with the help of one of the provided plugin integration below:
+# Moved
 
-  * [[PaperTrail]] (ActiveRecord)
-  * [mongoid_audit](https://github.com/rs-pro/mongoid-audit) (Mongoid)
-  * [[Internal audit plugin]] (ActiveRecord - legacy)
-
-If you wish to rollback any changes recorded by PaperTrail, use [RailsAdminHistoryRollback](https://github.com/rikkipitt/rails_admin_history_rollback). It provides a visual diff of the model changes with the ability to revert. See below screenshots.
-
-## Screenshots
-
-![History view](https://github.com/rikkipitt/rails_admin_history_rollback/raw/master/screenshots/history.png "history view")
-
-![Modal view](https://github.com/rikkipitt/rails_admin_history_rollback/raw/master/screenshots/modal.png "modal view")
+This wiki has been retired. This page now lives at [auditing.md](https://github.com/railsadminteam/rails_admin/blob/master/docs/auditing.md) in the repository.

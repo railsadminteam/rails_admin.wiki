@@ -1,13 +1,3 @@
-### Example authorizations for cancan:
+# Moved
 
-```ruby
-  can :manage, :all
-  # includes
-  can :show_in_app, :all
-  # includes
-  can :show_in_app, Model
-  # includes
-  can :show_in_app, Model, { conditions }
-```
-
-[[More here|https://github.com/sferik/rails_admin/blob/master/lib/rails_admin/config/actions/show_in_app.rb]]
+This wiki has been retired. This page now lives at [show-in-app-action.md](https://github.com/railsadminteam/rails_admin/blob/master/docs/show-in-app-action.md) in the repository.

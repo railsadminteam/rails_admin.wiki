@@ -1,5 +1,3 @@
-Section used for the update (edit) view.
+# Moved
 
-It inherits its configuration from the `base` section and the `edit` section.
-
-[[More here|https://github.com/sferik/rails_admin/blob/master/lib/rails_admin/config/sections/update.rb]]
+This wiki has been retired. This page now lives at [update.md](https://github.com/railsadminteam/rails_admin/blob/master/docs/update.md) in the repository.

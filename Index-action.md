@@ -1,15 +1,3 @@
-### Example authorizations for CanCanCan:
+# Moved
 
-```ruby
-  can :manage, :all
-  # includes
-  can :read, :all
-  # includes
-  can :read, Model
-  # includes
-  can :index, Model
-  # includes
-  can :index, Model, { conditions }
-```
-
-[[More here|https://github.com/sferik/rails_admin/blob/master/lib/rails_admin/config/actions/index.rb]]
+This wiki has been retired. This page now lives at [index-action.md](https://github.com/railsadminteam/rails_admin/blob/master/docs/index-action.md) in the repository.

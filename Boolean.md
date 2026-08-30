@@ -1,3 +1,3 @@
-Default view_helper is a checkbox - when checked, the value of the attribute is the `String`, `"1"`.
+# Moved
 
-[[More here|https://github.com/sferik/rails_admin/blob/master/lib/rails_admin/config/fields/types/boolean.rb]]
+This wiki has been retired. This page now lives at [boolean.md](https://github.com/railsadminteam/rails_admin/blob/master/docs/boolean.md) in the repository.

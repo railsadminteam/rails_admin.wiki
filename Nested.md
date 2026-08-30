@@ -1,5 +1,3 @@
-Section used for the edit views (create/update) when the object is nested.
+# Moved
 
-It inherits its configuration from the `base` section and the `edit` section.
-
-[[More here|https://github.com/sferik/rails_admin/blob/master/lib/rails_admin/config/sections/nested.rb]]
+This wiki has been retired. This page now lives at [nested.md](https://github.com/railsadminteam/rails_admin/blob/master/docs/nested.md) in the repository.

@@ -1,3 +1,3 @@
-Parent class for all fields, should not be used directly.
+# Moved
 
-[[More here|https://github.com/sferik/rails_admin/blob/master/lib/rails_admin/config/fields/base.rb]]
+This wiki has been retired. This page now lives at [base-field.md](https://github.com/railsadminteam/rails_admin/blob/master/docs/base-field.md) in the repository.

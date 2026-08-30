@@ -1,9 +1,3 @@
-RailsAdmin doesn't need authentication to function, though other dependencies (PaperTrail, History, Cancan..) might need it.
+# Moved
 
-It is perfectly legal to do:
-
-```ruby
-# config/initializers/rails_admin.rb
-config.authenticate_with {}
-config.current_user_method {}
-```
+This wiki has been retired. This page now lives at [no-authentication.md](https://github.com/railsadminteam/rails_admin/blob/master/docs/no-authentication.md) in the repository.

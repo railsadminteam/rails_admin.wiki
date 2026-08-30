@@ -1,3 +1,3 @@
-[[Example here|https://github.com/sferik/rails_admin/wiki/How-to-set-default-values]]
+# Moved
 
-[[More here|https://github.com/sferik/rails_admin/blob/master/lib/rails_admin/config/fields/types/hidden.rb]]
+This wiki has been retired. This page now lives at [hidden.md](https://github.com/railsadminteam/rails_admin/blob/master/docs/hidden.md) in the repository.

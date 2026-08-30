@@ -1,5 +1,3 @@
-Section used for the edit views (create/update) when the object is edited via the AJAX modal.
+# Moved
 
-It inherits its configuration from the `base` section and the `edit` section.
-
-[[More here|https://github.com/sferik/rails_admin/blob/master/lib/rails_admin/config/sections/modal.rb]]
+This wiki has been retired. This page now lives at [modal.md](https://github.com/railsadminteam/rails_admin/blob/master/docs/modal.md) in the repository.

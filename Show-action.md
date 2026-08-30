@@ -1,15 +1,3 @@
-### Example authorizations for cancan:
+# Moved
 
-```ruby
-  can :manage, :all
-  # includes
-  can :read, :all
-  # includes
-  can :read, Model
-  # includes
-  can :show, Model
-  # includes
-  can :show, Model, { conditions }
-```
-
-[[More here|https://github.com/sferik/rails_admin/blob/master/lib/rails_admin/config/actions/show.rb]]
+This wiki has been retired. This page now lives at [show-action.md](https://github.com/railsadminteam/rails_admin/blob/master/docs/show-action.md) in the repository.

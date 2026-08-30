@@ -1,11 +1,3 @@
-You can build your custom authorization logic, such as:
+# Moved
 
-```ruby
-RailsAdmin.config do |config|
-  config.authenticate_with do
-    authenticate_or_request_with_http_basic('Site Message') do |username, password|
-      username == 'foo' && password == 'bar'
-    end
-  end
-end
-```
+This wiki has been retired. This page now lives at [basic-access-authentication.md](https://github.com/railsadminteam/rails_admin/blob/master/docs/basic-access-authentication.md) in the repository.

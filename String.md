@@ -1,3 +1,3 @@
-Options: html_attributes (maxlength and size)
+# Moved
 
-[[More here|https://github.com/sferik/rails_admin/blob/master/lib/rails_admin/config/fields/types/string.rb]]
+This wiki has been retired. This page now lives at [string.md](https://github.com/railsadminteam/rails_admin/blob/master/docs/string.md) in the repository.

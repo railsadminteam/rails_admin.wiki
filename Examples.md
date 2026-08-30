@@ -1,4 +1,3 @@
-#### Drop your examples here, eh?
+# Moved
 
-##### chadical's examples
-- [[Burly, dynamically reloading RailsAdmin.config, enjoy. (Some goofy stuff going on in there but. hey it works for me.)|https://github.com/sferik/rails_admin/wiki/How-to:-Reloading-RailsAdmin-Config-Automatically]]
+This wiki has been retired. This page now lives at [examples.md](https://github.com/railsadminteam/rails_admin/blob/master/docs/examples.md) in the repository.

@@ -1,13 +1,3 @@
-### Example authorizations for cancan:
+# Moved
 
-```ruby
-  can :manage, :all
-  # includes
-  can :history, :all
-  # includes
-  can :history, Model
-  # includes
-  can :history, Model, { conditions }
-```
-
-[[More here|https://github.com/sferik/rails_admin/blob/master/lib/rails_admin/config/actions/history_index.rb]]
+This wiki has been retired. This page now lives at [history-index-action.md](https://github.com/railsadminteam/rails_admin/blob/master/docs/history-index-action.md) in the repository.

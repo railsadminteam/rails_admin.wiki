@@ -1,20 +1,3 @@
-### Example authorizations for cancan:
+# Moved
 
-```ruby
-  # with
-  alias_action :update, :destroy, :create, :to => :write
-  
-  can :manage, :all
-  # includes
-  can :write, :all
-  # includes
-  can :write, Model
-  # includes
-  can :destroy, Model
-  # includes
-  can :destroy, Model, { conditions }
-  # equals
-  can :delete, Model, { conditions }
-```
-
-[[More here|https://github.com/sferik/rails_admin/blob/master/lib/rails_admin/config/actions/delete.rb]]
+This wiki has been retired. This page now lives at [delete-action.md](https://github.com/railsadminteam/rails_admin/blob/master/docs/delete-action.md) in the repository.

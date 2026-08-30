@@ -1,11 +1,3 @@
-History is RailsAdmin's historic change observer.
+# Moved
 
-It used to be activated by default, not anymore.
-
-Activate it with:
-
-```ruby
-config.audit_with :history, User
-```
-
-User should be your 'user' model.
+This wiki has been retired. This page now lives at [history.md](https://github.com/railsadminteam/rails_admin/blob/master/docs/history.md) in the repository.

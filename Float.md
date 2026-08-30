@@ -1,1 +1,3 @@
-[[More here|https://github.com/sferik/rails_admin/blob/master/lib/rails_admin/config/fields/types/float.rb]]
+# Moved
+
+This wiki has been retired. This page now lives at [float.md](https://github.com/railsadminteam/rails_admin/blob/master/docs/float.md) in the repository.

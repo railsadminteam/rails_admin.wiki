@@ -1,13 +1,3 @@
-### Example authorizations for cancan:
+# Moved
 
-```ruby
-  can :manage, :all
-  # includes
-  can :export, :all
-  # includes
-  can :export, Model
-  # includes
-  can :export, Model, { conditions }
-```
-
-[[More here|https://github.com/sferik/rails_admin/blob/master/lib/rails_admin/config/actions/export.rb]]
+This wiki has been retired. This page now lives at [export-action.md](https://github.com/railsadminteam/rails_admin/blob/master/docs/export-action.md) in the repository.
